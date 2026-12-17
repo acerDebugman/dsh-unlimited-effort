@@ -18,7 +18,7 @@
 
 ## 安装
 
-不声明 DSH 版本门槛（`engines.dsh`），所以任意版本的 DeepSeek Harness 都会加载它。已在 `0.2.1-rc.3` 与 `0.3.0-rc.1` 上验证。
+不声明 DSH 版本门槛（`engines.dsh`），所以任意版本的 DeepSeek Harness 都会加载它。已在 `0.2.1-rc.3`、`0.3.0-rc.1` 与 `0.3.0-rc.2` 上验证。
 
 ```sh
 dsh plugin --profile desktop add dsh-unlimited-effort

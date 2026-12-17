@@ -18,7 +18,7 @@
 
 ## Install
 
-Declares no DSH version gate (`engines.dsh`), so any DeepSeek Harness version loads it. Verified on `0.2.1-rc.3` and `0.3.0-rc.1`.
+Declares no DSH version gate (`engines.dsh`), so any DeepSeek Harness version loads it. Verified on `0.2.1-rc.3`, `0.3.0-rc.1`, and `0.3.0-rc.2`.
 
 ```sh
 dsh plugin --profile desktop add dsh-unlimited-effort
